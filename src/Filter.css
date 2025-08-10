@@ -1,0 +1,16 @@
+/* Filter.css */
+.filter-container {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-container input[type="text"],
+.filter-container input[type="number"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+  width: 250px;
+}
